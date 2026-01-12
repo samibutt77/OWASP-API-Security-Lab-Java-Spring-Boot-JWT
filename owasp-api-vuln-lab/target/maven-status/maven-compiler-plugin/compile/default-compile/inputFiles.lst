@@ -1,0 +1,14 @@
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/config/SecurityConfig.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/web/UserController.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/repo/AppUserRepository.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/service/JwtService.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/web/AdminController.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/config/DataSeeder.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/web/AccountController.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/securityIntegrationsTests.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/OwaspApiVulnLabApplication.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/model/Account.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/web/AuthController.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/web/GlobalErrorHandler.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/repo/AccountRepository.java
+/mnt/hgfs/share/owasp-api-vuln-lab/src/main/java/edu/nu/owaspapivulnlab/model/AppUser.java
